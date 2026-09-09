@@ -14,45 +14,45 @@ msgstr ""
 "X-Generator: Poedit 3.0.1\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e\n"
-"X-Poedit-SearchPath-0: azrcrv-taxonomy-index.php\n"
+"X-Poedit-SearchPath-0: azrcrv-azrcrv-ti.php\n"
 
-#: azrcrv-taxonomy-index.php:151
+#: azrcrv-azrcrv-ti.php:151
 msgid "Settings"
 msgstr ""
 
-#: azrcrv-taxonomy-index.php:168
+#: azrcrv-azrcrv-ti.php:168
 msgid "Taxonomy Index Settings"
 msgstr ""
 
-#: azrcrv-taxonomy-index.php:169
+#: azrcrv-azrcrv-ti.php:169
 msgid "Taxonomy Index"
 msgstr ""
 
-#: azrcrv-taxonomy-index.php:183
+#: azrcrv-azrcrv-ti.php:183
 msgid "You do not have sufficient permissions to access this page."
 msgstr ""
 
-#: azrcrv-taxonomy-index.php:197
+#: azrcrv-azrcrv-ti.php:197
 msgid ""
 "Displays Index of Categories/Tags or other taxonomy types using taxonomy-"
 "index Shortcode. This plugin is multi-site compatible."
 msgstr ""
 
-#: azrcrv-taxonomy-index.php:199
-msgid "Example use: [taxonomy-index taxonomy=\"category\" slug=\"ice-cream\"]"
+#: azrcrv-azrcrv-ti.php:199
+msgid "Example use: [azrcrv-ti taxonomy=\"category\" slug=\"ice-cream\"]"
 msgstr ""
 
-#: azrcrv-taxonomy-index.php:200
+#: azrcrv-azrcrv-ti.php:200
 msgid "Alternative <strong>ti</strong> shortcode can also be used"
 msgstr ""
 
-#: azrcrv-taxonomy-index.php:201
+#: azrcrv-azrcrv-ti.php:201
 msgid ""
 "Taxonomy can be set to <strong>category</strong> or <strong>tag</strong> or "
 "other taxonomy post type."
 msgstr ""
 
-#: azrcrv-taxonomy-index.php:204
+#: azrcrv-azrcrv-ti.php:204
 msgid ""
 "has the following plugins which allow shortcodes to be used in comments and "
 "widgets:"
