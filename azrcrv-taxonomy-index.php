@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Taxonomy Index
  * Description:		Displays Index of Categories/Tags or other taxonomy types using taxonomy-index Shortcode.
- * Version:			2.0.0
+ * Version:			2.0.1
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve
